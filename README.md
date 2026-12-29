@@ -4,7 +4,7 @@
 
 Comecei a programar por conta própria, em 2024, e hoje curso Sistemas de Informação na Universidade Federal de Uberlândia. Tenho mais experiência com aplicações web e estou ampliando minha atuação para games, visão computacional e inteligência artificial. Também sou técnico em Administração, o que me ajuda a pensar em sistemas viáveis e úteis para quem os utiliza.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-7c3aed?style=for-the-badge)](https://samuel-oripes.github.io/portifolio/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-7c3aed?style=for-the-badge)](https://samuel-oripes.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/samuel-oripes)
 [![E-mail](https://img.shields.io/badge/E--mail-3b3054?style=for-the-badge)](mailto:samuel.oripes.dev@gmail.com)
 
@@ -22,7 +22,7 @@ Comecei a programar por conta própria, em 2024, e hoje curso Sistemas de Inform
 - **Comando por gestos:** uma mão digital que acompanha, pela câmera, os movimentos da mão do usuário.
 - **Clube do livro:** grupos de leitura com metas, acompanhamento do progresso e chat em tempo real.
 
-O código de cada projeto será publicado aqui conforme ele ficar pronto. Enquanto isso, conheça o [código do meu portfólio](https://github.com/Samuel-Oripes/portifolio).
+O código de cada projeto será publicado aqui conforme ele ficar pronto. Enquanto isso, conheça o [código do meu portfólio](https://github.com/Samuel-Oripes/portfolio).
 
 ## Formação
 
